@@ -83,7 +83,7 @@
 
 ---
 
-## 6. Bonus Features
+## 6. Future Features
 
 ### Search Functionality
 * Users can search for products or sellers using keywords and view relevant search results.
