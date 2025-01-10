@@ -1,4 +1,5 @@
-# **Database Schema**
+**<h1 align="center" >DB Schema</h1>**
+
 
 ![bopstop-database-schema](Group-BandCamp.png)
 
