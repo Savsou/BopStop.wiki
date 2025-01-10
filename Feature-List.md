@@ -1,4 +1,5 @@
-# Feature List
+**<h1 align="center" >Feature List</h1>**
+
 ---
 
 ## 1. New account creation, log in, log out, and guest/demo login
