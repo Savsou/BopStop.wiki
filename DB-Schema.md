@@ -1,7 +1,7 @@
 **<h1 align="center" >DB Schema</h1>**
 
 
-![bopstop-database-schema](Group-BandCamp.png)
+![bopstop-database-schema](https://bopstop-image-bucket.s3.us-east-1.amazonaws.com/Group-BandCamp.png)
 
 ## `users`
 
